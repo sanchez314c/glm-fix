@@ -26,3 +26,6 @@ legacy/
 .idea/
 .vscode/
 *.iml
+.env.*
+!.env.example
+node_modules/
